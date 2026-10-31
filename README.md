@@ -30,7 +30,7 @@ On Windows, activate the virtual environment with `.venv\Scripts\activate`.
 2. Select **Run experiment**. The app generates the data and trains both models locally.
 3. Compare accuracy across the familiar, neutral, and reversed background environments.
 4. Review the counterfactual image pairs. Each pair keeps the object fixed and changes its background.
-5. Inspect the stop-by-stop? No: inspect the training curves and per-class results in the dashboard.
+5. Review per-class results and training curves in the dashboard.
 
 ## Experiment design
 
