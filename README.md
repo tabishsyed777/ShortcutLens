@@ -45,3 +45,44 @@ The scenes are procedurally generated and intentionally simple. Results do not e
 ## License
 
 Original project code is available under the MIT License.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["ShortcutLens"]
+    root --> n0["shortcutlens/ (4 files): Project file"]
+    root --> n1["app.py: Application entrypoint"]
+    root --> n2["requirements.txt: Python dependency manifest"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `ShortcutLens` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 9 |
+| **Primary Languages** | Python (5) |
+| **Tests** | None detected |
+| **CI / Workflows** | Not configured |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `shortcutlens/` | Directory | 4 | Project directory |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `app.py` | File | 1 | Application entrypoint |
+| `LICENSE` | File | 1 | License terms |
+| `README.md` | File | 1 | Project documentation |
+| `requirements.txt` | File | 1 | Python dependency manifest |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Install dependencies** | `pip install -r requirements.txt` |
